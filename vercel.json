@@ -1,4 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo 'Prebuilt client preview: no install needed'",
+  "buildCommand": "echo 'Prebuilt client preview in deploy/site'",
+  "outputDirectory": "deploy/site",
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
